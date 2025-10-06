@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaishnavi Adlinge - Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Styles & Lemon Yellow Theme */
+        :root {
+            --primary-bg: #FFFFFF;
+            --accent-light: #FFFACD; /* Light Lemon Yellow */
+            --accent-dark: #FACC15;  /* Deeper Yellow */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--primary-bg);
+            color: #333;
+            line-height: 1.6;
+        }
+        .section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+            color: #1a202c; /* Dark text */
+            font-weight: 700;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 4px;
+            background-color: var(--accent-dark);
+            border-radius: 2px;
+        }
+
+        /* Scroll Animation Classes */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+            transition-delay: 0s;
+        }
+
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Utility for slight hover effect on cards */
+        .hover-card:hover {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transform: translateY(-2px);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Hero Section -->
+    <header class="py-16 md:py-24 bg-gray-50/50 border-b-4 border-yellow-400">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8">
+            <div class="animate-on-scroll">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 mb-2">Vaishnavi Santosh Adlinge</h1>
+                <p class="text-xl font-semibold text-yellow-600 mb-6">Fresher | Event Operations & Computer Science</p>
+
+                <div class="flex flex-col sm:flex-row sm:space-x-8 text-gray-600 text-sm sm:text-base mb-8">
+                    <div class="flex items-center space-x-2 mb-2 sm:mb-0">
+                        <svg class="w-5 h-5 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        <span>9766158189</span>
+                    </div>
+                    <div class="flex items-center space-x-2 mb-2 sm:mb-0">
+                        <svg class="w-5 h-5 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-9 9m4.5-1.206a8.959 8.959 0 01-4.5 1.206"></path></svg>
+                        <span>vaishnaviadlinge2004@gmail.com</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <svg class="w-5 h-5 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        <span>Pune 411047</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Career Objective -->
+            <div class="p-6 rounded-xl bg-white shadow-lg animate-on-scroll" style="transition-delay: 0.2s;">
+                <h2 class="text-xl font-bold text-gray-800 mb-3 section-title">Career Objective</h2>
+                <p class="text-gray-700 italic">
+                    Motivated and detail-oriented fresher looking to start a career in event operations. Ready to support the planning and execution of seamless events and contribute to creating magical moments.
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Sections -->
+    <main class="max-w-4xl mx-auto px-6 lg:px-8 py-12 md:py-20">
+
+        <!-- Education & Internship -->
+        <div class="grid md:grid-cols-2 gap-10 mb-16">
+            
+            <!-- Education -->
+            <section id="education">
+                <h2 class="text-2xl font-extrabold mb-6 section-title animate-on-scroll">Education</h2>
+                
+                <!-- Master's -->
+                <div class="p-6 bg-yellow-100 rounded-xl mb-6 shadow-md hover-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <p class="text-sm font-light text-gray-600">2025 - 2027</p>
+                    <h3 class="text-lg font-bold text-gray-800">Master of Science in Computer Science</h3>
+                    <p class="text-yellow-700">Haribhai V. Desai College Pune</p>
+                </div>
+
+                <!-- Bachelor's -->
+                <div class="p-6 bg-yellow-100 rounded-xl shadow-md hover-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <p class="text-sm font-light text-gray-600">2022 - 2025</p>
+                    <h3 class="text-lg font-bold text-gray-800">Bachelor of Computer Science</h3>
+                    <p class="text-yellow-700">Savitribai Phule Pune University</p>
+                </div>
+            </section>
+
+            <!-- Internship -->
+            <section id="internship">
+                <h2 class="text-2xl font-extrabold mb-6 section-title animate-on-scroll">Internship</h2>
+                <div class="p-6 bg-white rounded-xl border border-yellow-300 shadow-md hover-card animate-on-scroll" style="transition-delay: 0.3s;">
+                    <p class="text-sm font-light text-gray-600">Jun 2024 - Oct 2024</p>
+                    <h3 class="text-lg font-bold text-gray-800">Web Development, Python Django Framework Intern</h3>
+                    <p class="text-yellow-700 mb-2">Gained hands-on experience in backend and web development.</p>
+                    <p class="text-gray-600 text-sm">Learned to build dynamic web applications using Python Django.</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Projects Section -->
+        <section id="projects" class="mb-16">
+            <h2 class="text-2xl font-extrabold mb-8 section-title animate-on-scroll">Key Projects & Initiatives</h2>
+            <div class="space-y-8">
+                
+                <!-- Project 1: Blinkit Sales Dashboard -->
+                <div class="p-6 border-l-4 border-yellow-500 bg-white rounded-xl shadow-md hover-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Blinkit Sales Performance Dashboard</h3>
+                    <p class="text-gray-700">Designed and developed an interactive dashboard in **Power BI** to monitor sales trends, analyze top-selling items, and improve inventory planning.</p>
+                </div>
+
+                <!-- Project 2: Blood Bank System -->
+                <div class="p-6 border-l-4 border-yellow-500 bg-white rounded-xl shadow-md hover-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Blood Bank Management System</h3>
+                    <p class="text-gray-700">Built a management system using **HTML, CSS, PHP, Java, and MySQL** database. Included modules for Admin, Hospital, and Donor management.</p>
+                </div>
+
+                <!-- Initiative 3: Fundraiser -->
+                <div class="p-6 border-l-4 border-yellow-500 bg-white rounded-xl shadow-md hover-card animate-on-scroll" style="transition-delay: 0.3s;">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Fundraiser (<span class="text-yellow-600">Event Operations Experience</span>)</h3>
+                    <p class="text-sm font-light text-gray-600">14 July 2025</p>
+                    <p class="text-gray-700">Joined fundraiser led by Ganga Jangid to support injured and stray animals. Helped **organize efforts** to provide food, shelter, and care for voiceless souls.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="mb-16">
+            <h2 class="text-2xl font-extrabold mb-8 section-title animate-on-scroll">Skills Matrix</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- Technical Skills -->
+                <div class="p-6 bg-yellow-50 rounded-xl shadow-lg animate-on-scroll" style="transition-delay: 0.1s;">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 text-yellow-700">Technical & Marketing Expertise</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <!-- Use badges for technical skills -->
+                        <span class="skill-badge">MS Excel</span>
+                        <span class="skill-badge">Google Sheet</span>
+                        <span class="skill-badge">Canva</span>
+                        <span class="skill-badge">PowerPoint</span>
+                        <span class="skill-badge">WordPress</span>
+                        <span class="skill-badge">Social Media</span>
+                        <span class="skill-badge">Google Ads</span>
+                        <span class="skill-badge">Google Analytics</span>
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">HTML/CSS</span>
+                        <span class="skill-badge">Video Creation</span>
+                        <span class="skill-badge">Email Marketing</span>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="p-6 bg-yellow-50 rounded-xl shadow-lg animate-on-scroll" style="transition-delay: 0.2s;">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 text-yellow-700">Soft Skills & Event Aptitude</h3>
+                    <ul class="space-y-2 list-inside list-disc marker:text-yellow-600 text-gray-700">
+                        <li>Strong Communication</li>
+                        <li>Effective Leadership</li>
+                        <li>Excellent Time Management</li>
+                        <li>Ability to be a Good Listener</li>
+                        <li>High Creativity</li>
+                        <li>Proficient Multitasking</li>
+                    </ul>
+                </div>
+            </div>
+            
+        </section>
+        
+        <!-- Certifications Section -->
+        <section id="certifications" class="mb-16">
+            <h2 class="text-2xl font-extrabold mb-8 section-title animate-on-scroll">Certifications & Workshops</h2>
+            <div class="grid sm:grid-cols-2 gap-6">
+                
+                <!-- Certification Item 1 -->
+                <div class="p-4 bg-white border border-gray-200 rounded-lg shadow-sm hover-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <h3 class="font-semibold text-gray-800">Digital Marketing & Soft Skills</h3>
+                    <p class="text-sm text-yellow-600">NASSCOM Foundation Course (Quantum Learning)</p>
+                </div>
+                
+                <!-- Certification Item 2 -->
+                <div class="p-4 bg-white border border-gray-200 rounded-lg shadow-sm hover-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <h3 class="font-semibold text-gray-800">Digital Marketing Associative</h3>
+                    <p class="text-sm text-yellow-600">FutureSkills Prime</p>
+                </div>
+                
+                <!-- Certification Item 3 -->
+                <div class="p-4 bg-white border border-gray-200 rounded-lg shadow-sm hover-card animate-on-scroll" style="transition-delay: 0.3s;">
+                    <h3 class="font-semibold text-gray-800">Google Analytics Certification</h3>
+                    <p class="text-sm text-yellow-600">Google</p>
+                </div>
+
+                <!-- Certification Item 4 -->
+                <div class="p-4 bg-white border border-gray-200 rounded-lg shadow-sm hover-card animate-on-scroll" style="transition-delay: 0.4s;">
+                    <h3 class="font-semibold text-gray-800">Business Analytics with Excel</h3>
+                    <p class="text-sm text-yellow-600">Microsoft Simpli Learn</p>
+                </div>
+                
+                <!-- Certification Item 5 -->
+                <div class="p-4 bg-white border border-gray-200 rounded-lg shadow-sm hover-card animate-on-scroll" style="transition-delay: 0.5s;">
+                    <h3 class="font-semibold text-gray-800">Web Development Python, Django framework Intern</h3>
+                    <p class="text-sm text-yellow-600">Internship Completion Certificate</p>
+                </div>
+                
+                <!-- Certification Item 6 -->
+                <div class="p-4 bg-white border border-gray-200 rounded-lg shadow-sm hover-card animate-on-scroll" style="transition-delay: 0.6s;">
+                    <h3 class="font-semibold text-gray-800">Trends in Digital Marketing: The AI Advantage</h3>
+                    <p class="text-sm text-yellow-600">Professional Development</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 py-6">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center text-gray-400 text-sm">
+            <p>&copy; 2025 Vaishnavi Santosh Adlinge. Built as a Portfolio.</p>
+        </div>
+    </footer>
+
+    <!-- Skill Badge Custom CSS -->
+    <script>
+        // Custom style for skill badges (added here since inline Tailwind can be verbose)
+        const style = document.createElement('style');
+        style.textContent = `
+            .skill-badge {
+                display: inline-flex;
+                align-items: center;
+                padding: 0.25rem 0.75rem;
+                background-color: var(--accent-dark);
+                color: #fff;
+                font-size: 0.875rem; /* text-sm */
+                font-weight: 600; /* font-semibold */
+                border-radius: 9999px; /* rounded-full */
+                margin-bottom: 0.5rem;
+                box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+    <!-- JavaScript for Scroll-Based Animation (Intersection Observer) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const elements = document.querySelectorAll('.animate-on-scroll');
+            
+            // Create the Intersection Observer instance
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Add the 'visible' class to trigger the transition
+                        entry.target.classList.add('visible');
+                        // Stop observing once visible
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                rootMargin: '0px',
+                threshold: 0.1 // Trigger when 10% of the item is visible
+            });
+
+            // Observe all elements
+            elements.forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+
+</body>
+</html>
